@@ -5,8 +5,7 @@ Read, Write and Validate X12 EDI files with simple EDI Parser written on C#.
 Main Features:
 
 * **EDI to JSON and JSON to EDI conversio**n. 
-EdiEngine uses Newtonsoft Json for serialization, and raw Newtonsoft Json reader for Deserialization.
-Json is an 
+EdiEngine uses Newtonsoft Json for serialization, and raw Newtonsoft Json reader for Deserialization. Json is a handy extension for the library. Imagine you can parse your EDI object directly in Angular or JQuery app.
 
 * **EDI to XML and XML to EDI conversion**. Edi Engine does not use XML as intermediate format, as many other engines do. 
 It uses POCO objects and XML is just an extension
