@@ -1,0 +1,22 @@
+# What is EdiEngine
+
+Simple .NET EDI Reader, Writer and Validator.
+Read, Write and Validate X12 EDI files with simple EDI Parser written on C#.
+Main Features:
+
+* **EDI to JSON and JSON to EDI conversio**n. 
+EdiEngine uses Newtonsoft Json for serialization, and raw Newtonsoft Json reader for Deserialization.
+Json is an 
+
+* **EDI to XML and XML to EDI conversion**. Edi Engine does not use XML as intermediate format, as many other engines do. 
+It uses POCO objects and XML is just an extension
+
+* **Configurable EDI X12 997 - Functional Acknowledgment** generation. You can setup whether to accept all messages, accept but say errors were noted or reject depending on your needs.
+
+* **HL Loop Hierarchical parsing** - Create real tree structure basing on HL segment hierarchy. No need to map every HL to map, this means one map can serve multiple need. Say for ASN it can be S-O-P-I or S-O-I hierarchy in one map.
+
+* **X12 Maps** Current repository contains all 004010 maps, including Purchase Order, Invoice, Shipment and many others.
+You can easily craft yours on their basis.
+
+## How To's
+Generate 997 - Functional Acknowledgment
