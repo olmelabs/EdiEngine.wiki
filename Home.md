@@ -18,5 +18,11 @@ It uses POCO objects and XML is just an extension
 * **X12 Maps** Current repository contains all 004010 maps, including Purchase Order, Invoice, Shipment and many others.
 You can easily craft yours on their basis.
 
+## Installation
+Clone and build the repository or simply install latest version from nuget.
+```
+Install-Package xEdi.EdiEngine
+```
+
 ## How To's
 [Generate 997 - Functional Acknowledgment](https://github.com/olmelabs/EdiEngine/wiki/Generate-EDI-997---Functional-Acknowledgment)
