@@ -25,6 +25,8 @@ Install-Package xEdi.EdiEngine
 ```
 
 ## How To's
-[Generate 997 - Functional Acknowledgment](https://github.com/olmelabs/EdiEngine/wiki/Generate-EDI-997---Functional-Acknowledgment)
-
 [Writing complete EDI Envelope with one message - Console App](https://github.com/olmelabs/EdiEngine/wiki/Write-EDI-Envelope)
+
+[Reading EDI and Writing JSON or XML - Console App](https://github.com/olmelabs/EdiEngine/wiki/Reading-EDI-and-Writing-JSON-or-XML)
+
+[Generate 997 - Functional Acknowledgment](https://github.com/olmelabs/EdiEngine/wiki/Generate-EDI-997---Functional-Acknowledgment)
