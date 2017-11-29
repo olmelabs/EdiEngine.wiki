@@ -15,7 +15,7 @@ IEA*1*000003438";
 EdiDataReader r = new EdiDataReader();
 EdiBatch ediBatch = r.FromString(edi);
             
-//control whether you need to accept all transaction or report error is such.
+//control whether you need to accept all transaction or report error if such.
 AckBuilderSettings ackSettings = new AckBuilderSettings(AckValidationErrorBehavour.AcceptAll, false, 100, 200);
 var ack = new AckBuilder(ackSettings);
 
