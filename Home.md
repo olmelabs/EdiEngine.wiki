@@ -19,4 +19,4 @@ It uses POCO objects and XML is just an extension
 You can easily craft yours on their basis.
 
 ## How To's
-Generate 997 - Functional Acknowledgment
+[Generate 997 - Functional Acknowledgment](https://github.com/olmelabs/EdiEngine/wiki/Generate-EDI-997---Functional-Acknowledgment)
