@@ -29,4 +29,8 @@ Install-Package xEdi.EdiEngine
 
 [Reading EDI and Writing JSON or XML - Console App](https://github.com/olmelabs/EdiEngine/wiki/Reading-EDI-and-Writing-JSON-or-XML)
 
+[Reading JSON or XML](https://github.com/olmelabs/EdiEngine/wiki/Reading-JSON-or-XML)
+
 [Generate 997 - Functional Acknowledgment](https://github.com/olmelabs/EdiEngine/wiki/Generate-EDI-997---Functional-Acknowledgment)
+
+[EDI X12 Map Example](https://github.com/olmelabs/EdiEngine/wiki/EDI-X12-Map-Example)
