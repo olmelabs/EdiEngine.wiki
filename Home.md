@@ -4,7 +4,7 @@ Simple .NET EDI Reader, Writer and Validator.
 Read, Write and Validate X12 EDI files with simple EDI Parser written on C#.
 Main Features:
 
-* **EDI to JSON and JSON to EDI conversio**n. 
+* **EDI to JSON and JSON to EDI conversion**. 
 EdiEngine uses Newtonsoft Json for serialization, and raw Newtonsoft Json reader for Deserialization. Json is a handy extension for the library. Imagine you can parse your EDI object directly in Angular or JQuery app.
 
 * **EDI to XML and XML to EDI conversion**. Edi Engine does not use XML as intermediate format, as many other engines do. 
@@ -30,8 +30,8 @@ Install-Package xEdi.EdiEngine
 
 [Reading JSON or XML](https://github.com/olmelabs/EdiEngine/wiki/Reading-JSON-or-XML)
 
-[Generate 997 - Functional Acknowledgment](https://github.com/olmelabs/EdiEngine/wiki/Generate-EDI-997---Functional-Acknowledgment)
+[Generate 997 - Functional Acknowledgment - Console App](https://github.com/olmelabs/EdiEngine/wiki/Generate-EDI-997---Functional-Acknowledgment)
 
 [EDI X12 Map Example](https://github.com/olmelabs/EdiEngine/wiki/EDI-X12-Map-Example)
 
-[Using custom maps](https://github.com/olmelabs/EdiEngine/wiki/Using-custom-maps)
+[Using custom maps - Console App](https://github.com/olmelabs/EdiEngine/wiki/Using-custom-maps)
