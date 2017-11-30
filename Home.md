@@ -33,3 +33,5 @@ Install-Package xEdi.EdiEngine
 [Generate 997 - Functional Acknowledgment](https://github.com/olmelabs/EdiEngine/wiki/Generate-EDI-997---Functional-Acknowledgment)
 
 [EDI X12 Map Example](https://github.com/olmelabs/EdiEngine/wiki/EDI-X12-Map-Example)
+
+[Using custom maps](https://github.com/olmelabs/EdiEngine/wiki/Using-custom-maps)
