@@ -3,7 +3,7 @@ Sometimes to implement particular trading partner requirements you need to creat
 In this example we have custom map and some custom segments. For simplicity segments are inherited from standard.
 SO the steps are.
 1. Create new Console Application
-2. Install Package from Nuget: Install-Package xEdi.EdiEngine -Version 1.3.2
+2. Install Package from Nuget: Install-Package xEdi.EdiEngine
 3. Add Segments folder to project
 4. Add file "Segments.cs" custom segments (here we inherit from repository for simplicity)
 ```cs
