@@ -1,14 +1,14 @@
 There are 5 Syntax Notes types in EDI X12.
 
-**P - Paired** If any element specified in the relational condition is present, then all must be present. For example
+**C - Conditional** If the first element specified in the condition is present, then all others must be present.
 
-**R - Required** At least one specified in the relational condition must be present
+**E - Exclusion** Not more than one can be present.
 
-**E - Exclusion** Not more than one can be present
+**L - List Conditional** If the first element specified is present, then at least one of the remaining elements must be present.
 
-**C - Conditional** If the first element specified in the condition is present, then all others must be present
+**P - Paired** If any element specified in the relational condition is present, then all must be present.
 
-**L - List Conditional** If the first element specified is present, then at least one of the remaining elements must be present
+**R - Required** At least one specified in the relational condition must be present.
 
 All types are now supported. Example syntax on PO 1 segment
 ```cs
