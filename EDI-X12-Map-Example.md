@@ -26,6 +26,8 @@ public class W05 : MapSegment
 {
     public W05()
     {
+	SyntaxNotes.AddRange(new[] { "P0405" });
+
         Content.AddRange(new MapDataElement[] {
             new E_0473 { ReqDes = RequirementDesignator.Mandatory  },
             new E_0285 { ReqDes = RequirementDesignator.Mandatory  },
