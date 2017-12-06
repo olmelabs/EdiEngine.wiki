@@ -14,6 +14,10 @@ It uses POCO objects and XML is just an extension
 
 * **HL Loop Hierarchical parsing** - Create real tree structure basing on HL segment hierarchy. No need to map every HL to map, this means one map can serve multiple need. Say for ASN it can be S-O-P-I or S-O-I hierarchy in one map.
 
+* **Syntax Notes**. All types of EDI Syntax notes are supported. P Paired, R Required, E Exclusion, C Conditional, L List Conditional
+
+* **Composite Data Elements** are supported, which is really important for HIPAA and sometimes for other transactions even in retail.
+
 * **X12 Maps** Current repository contains all 004010 maps, including Purchase Order, Invoice, Shipment and many others.
 You can easily craft yours on their basis.
 
