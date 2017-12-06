@@ -14,7 +14,7 @@ It uses POCO objects and XML is just an extension
 
 * **HL Loop Hierarchical parsing** - Create real tree structure basing on HL segment hierarchy. No need to map every HL to map, this means one map can serve multiple needs. Say for ASN it can be S-O-P-I or S-O-I hierarchy in one map.
 
-* **Syntax Notes**. All types of EDI Syntax notes are supported. P Paired, R Required, E Exclusion, C Conditional, L List Conditional
+* **Syntax Notes**. All types of [EDI Syntax notes](https://github.com/olmelabs/EdiEngine/wiki/Syntax-Notes) are supported. P Paired, R Required, E Exclusion, C Conditional, L List Conditional
 
 * **Composite Data Elements** are supported, which is really important for HIPAA and sometimes for other transactions even in retail.
 
