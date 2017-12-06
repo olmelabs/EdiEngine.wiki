@@ -1,4 +1,3 @@
-## Syntax Notes
 There are 5 Syntax Notes types in EDI X12.
 
 **P - Paired** If any element specified in the relational condition is present, then all must be present. For example
