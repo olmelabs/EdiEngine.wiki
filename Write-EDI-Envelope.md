@@ -22,11 +22,11 @@ namespace ConsoleApplication1
 
             var seg = new EdiSegment(sDef);
             seg.Content.AddRange(new[] {
-                new EdiDataElement(sDef.Content[0], "N"),
-                new EdiDataElement(sDef.Content[1], "538686"),
-                new EdiDataElement(sDef.Content[2], null),
-                new EdiDataElement(sDef.Content[3], "001001"),
-                new EdiDataElement(sDef.Content[4], "538686")
+                new EdiSimpleDataElement((MapSimpleDataElement)sDef.Content[0], "N"),
+                new EdiSimpleDataElement((MapSimpleDataElement)sDef.Content[1], "538686"),
+                new EdiSimpleDataElement((MapSimpleDataElement)sDef.Content[2], null),
+                new EdiSimpleDataElement((MapSimpleDataElement)sDef.Content[3], "001001"),
+                new EdiSimpleDataElement((MapSimpleDataElement)sDef.Content[4], "538686")
             });
 
             t.Content.Add(seg);
